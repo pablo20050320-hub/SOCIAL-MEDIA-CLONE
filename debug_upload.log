@@ -1,0 +1,46 @@
+[2026-02-14 13:03:13] === POST CREATE STARTED ===
+[2026-02-14 13:03:13] User ID: 8
+[2026-02-14 13:03:13] Content: 
+[2026-02-14 13:03:13] Privacy: public
+[2026-02-14 13:03:13] Feeling: 
+[2026-02-14 13:03:13] File detected: CALAMANSI JUICE.jpg
+[2026-02-14 13:03:13] File size: 64145
+[2026-02-14 13:03:13] File type: image/jpeg
+[2026-02-14 13:03:13] Temp name: D:\Downloads\xampp apps\tmp\php3A38.tmp
+[2026-02-14 13:03:13] Error code: 0
+[2026-02-14 13:03:13] Extension: jpg
+[2026-02-14 13:03:13] Upload directory: uploads/posts/images/
+[2026-02-14 13:03:13] Directory already exists
+[2026-02-14 13:03:13] Target path: uploads/posts/images/1771045393_699002116052a.jpg
+[2026-02-14 13:03:13] File moved successfully
+[2026-02-14 13:03:13] File verified: uploads/posts/images/1771045393_699002116052a.jpg
+[2026-02-14 13:03:13] Media type: image
+[2026-02-14 13:03:13] Inserting to database...
+[2026-02-14 13:03:13] Media path: uploads/posts/images/1771045393_699002116052a.jpg
+[2026-02-14 13:03:13] Media type: image
+[2026-02-14 13:03:13] SUCCESS: Post created with ID: 26
+[2026-02-14 13:03:13] === POST CREATE ENDED ===
+
+[2026-02-21 09:30:30] === POST CREATE STARTED ===
+[2026-02-21 09:30:30] User ID: 9
+[2026-02-21 09:30:30] Content: 
+[2026-02-21 09:30:30] Privacy: public
+[2026-02-21 09:30:30] Feeling: 
+[2026-02-21 09:30:30] File detected: CHICKEN ADOBO.jpg
+[2026-02-21 09:30:30] File size: 118314
+[2026-02-21 09:30:30] File type: image/jpeg
+[2026-02-21 09:30:30] Temp name: D:\Downloads\xampp apps\tmp\php1832.tmp
+[2026-02-21 09:30:30] Error code: 0
+[2026-02-21 09:30:30] Extension: jpg
+[2026-02-21 09:30:30] Upload directory: uploads/posts/images/
+[2026-02-21 09:30:30] Directory already exists
+[2026-02-21 09:30:30] Target path: uploads/posts/images/1771637430_69990ab65c102.jpg
+[2026-02-21 09:30:30] File moved successfully
+[2026-02-21 09:30:30] File verified: uploads/posts/images/1771637430_69990ab65c102.jpg
+[2026-02-21 09:30:30] Media type: image
+[2026-02-21 09:30:30] Inserting to database...
+[2026-02-21 09:30:30] Media path: uploads/posts/images/1771637430_69990ab65c102.jpg
+[2026-02-21 09:30:30] Media type: image
+[2026-02-21 09:30:30] SUCCESS: Post created with ID: 27
+[2026-02-21 09:30:30] === POST CREATE ENDED ===
+
